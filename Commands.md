@@ -6,7 +6,7 @@ disband, list, map, motd, leader, chat, buyclaim, desc, description, bypass, unc
 
 -------------------------------------------------------------------------------------------------------------------
 
-                                         **COMMANDS EDIT HISTORY:**
+                               **COMMANDS EDIT HISTORY:**
 
 1. Removed "/g donate" and "/g commands" commands. [Update 0.7.2]
 2. Added "/g stats <player>" command. [Update 0.7.2]
