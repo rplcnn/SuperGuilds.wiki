@@ -1,5 +1,5 @@
 config.sk;
-`#         SUPER GUILDS
+<div id="showwithbox_id" onclick="document.getElementById('spoilerwithbox_id').style.display=''; document.getElementById('showwithbox_id').style.display='none';" style="border:dotted 1px; width:200px; height:100px;">Click anywhere inside the box to show spoiler.</div><div id="spoilerwithbox_id" onclick="document.getElementById('spoilerwithbox_id').style.display='none'; document.getElementById('showwithbox_id').style.display='';" style="display:none;border:dotted 1px; width:200px; height:100px;">#         SUPER GUILDS
 variables:
 	{configversion} = "v069b"
 	{autoupdater} = "true"
@@ -77,4 +77,4 @@ variables:
 	{antilogouttype} = "death"
 	# If yaml file of guild is not exist guild automatically removed.
 	{nofilepurge} = "true"
-`
+<br><br>Click here for show config.sk file.</div>
