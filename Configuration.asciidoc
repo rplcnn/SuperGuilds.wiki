@@ -1,2 +1,0 @@
-config.sk;
-<iframe name="iFrame1" src="http://site adresini yaz" frameborder="1" width="800" scrolling="yes" height="900"></iframe>
