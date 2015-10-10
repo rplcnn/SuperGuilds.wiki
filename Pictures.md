@@ -1,1 +1,1 @@
-![](http://i.imgur.com/p7nVxJT.png)
+https://www.spigotmc.org/threads/super-guilds-the-new-dimension-of-faction-system-50-sale-for-100-downloads-big-sale.61632/
